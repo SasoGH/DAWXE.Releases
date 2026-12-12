@@ -4,7 +4,7 @@ A Windows workspace for local and SSH terminals, the AI agent command-line tools
 
 **[Download the latest release](https://github.com/JSstudent/DAWXE.Releases/releases/latest)** and run `DAWXE_<version>_x64-setup.exe`.
 
-Free for personal and professional use, including at work.
+Free for personal, non-commercial use only. Not for use at work or in any business or organization.
 
 ## Requirements
 
@@ -27,7 +27,7 @@ DAWXE has no account, analytics or telemetry, and sends nothing to its author. I
 
 ## Licence
 
-DAWXE is free under the [DAWXE licence](LICENSE.txt). You may use it at home and at work, on any number of your own computers, and your organization may install it for its staff. You may link to this page or publish a winget or Scoop entry that downloads from here. Please don't offer DAWXE for download anywhere else, sell it, or publish changed builds.
+DAWXE is free for personal, non-commercial use under the [DAWXE licence](LICENSE.txt). You may use it on any number of your own computers for your own private purposes. You may not use it at work, for paid work, or in or for a business or any other organization. You may link to this page or publish a winget or Scoop entry that downloads from here. Please don't offer DAWXE for download anywhere else, sell it, or publish changed builds.
 
 ## Bugs and security
 

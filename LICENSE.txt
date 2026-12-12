@@ -6,11 +6,12 @@ Contact: dawxe.si@gmail.com · Official download: https://github.com/JSstudent/D
 By installing or using DAWXE you accept this licence. If you do not accept it,
 do not install or use DAWXE.
 
-1. Use. DAWXE is free. You may install it on any number of computers you own
-   or control and use it for any lawful purpose, including personal use and
-   professional or paid work. An organization may install DAWXE for its staff
-   and contractors, and may keep the unmodified setup on an internal share or
-   in a software catalogue that only they can reach.
+1. Use. DAWXE is free for personal, non-commercial use only. You may install
+   it on any number of computers you own and use it for your own private
+   purposes. You may not use DAWXE at work, for any work you are paid for, or
+   in or on behalf of a business, government or other organization, and no
+   organization may install or deploy it. Any other use needs the licensor's
+   prior written permission, which the licensor need not give.
 
 2. Sharing. Anyone may link to the official download, or publish a
    package-manager entry, such as winget or Scoop, that downloads the
