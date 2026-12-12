@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in DAWXE doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Don't paste logs, paths, host names, user names or tokens.
+        Report security problems privately with **Security → Report a vulnerability**, or by email to dawxe.si@gmail.com.
+  - type: input
+    id: version
+    attributes:
+      label: DAWXE version
+      description: "Settings → Diagnostics → App updates shows it."
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      description: "Run `winver` to see it."
+      placeholder: "Windows 11 24H2, build 26100"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.

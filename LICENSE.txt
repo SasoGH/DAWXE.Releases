@@ -1,0 +1,61 @@
+DAWXE END-USER LICENCE
+
+Copyright (c) 2026 Sašo Z., Kranj, Slovenia. All rights reserved.
+Contact: dawxe.si@gmail.com · Official download: https://github.com/JSstudent/DAWXE.Releases
+
+By installing or using DAWXE you accept this licence. If you do not accept it,
+do not install or use DAWXE.
+
+1. Use. DAWXE is free. You may install it on any number of computers you own
+   or control and use it for any lawful purpose, including personal use and
+   professional or paid work. An organization may install DAWXE for its staff
+   and contractors, and may keep the unmodified setup on an internal share or
+   in a software catalogue that only they can reach.
+
+2. Sharing. Anyone may link to the official download, or publish a
+   package-manager entry, such as winget or Scoop, that downloads the
+   unmodified setup from it. Without written permission, you may not offer
+   DAWXE for download anywhere else, sell, rent or bundle it, or publish a
+   changed build.
+
+3. Restrictions. You may not change, patch or repackage DAWXE, remove its
+   notices, bypass the signature check on its updates, or reverse engineer,
+   decompile or disassemble it, except where the law allows this.
+
+4. Third-party components. DAWXE includes open-source components under their
+   own licences, listed in NOTICE.md and the licenses folder. This licence does
+   not limit your rights under those licences. For the components under the
+   Eclipse Public License 2.0, their contributors give no warranties and accept
+   no liability, any terms here that differ from that licence are offered by
+   the licensor alone, and NOTICE.md says where their source is available.
+   The Microsoft Visual C++ runtime files may be used only as part of DAWXE;
+   Microsoft gives no warranty and accepts no liability for them.
+
+5. Third-party tools and AI agents. DAWXE starts programs you install
+   yourself, such as AI agent command-line tools, and connects to computers you
+   choose over SSH. They are not part of DAWXE, and they run under their
+   providers' own terms, prices and privacy policies. You are responsible for
+   what you and those programs do, including the files agents change or
+   delete. Keep backups.
+
+6. Updates and privacy. DAWXE sends nothing to the licensor. When it starts,
+   it asks GitHub whether a newer version exists; you can turn this off with
+   Check for updates at startup in Settings. An update is installed only when
+   you choose, after its signature is checked. Each version you receive stays
+   licensed under the terms it came with.
+
+7. No warranty. To the extent the law allows, DAWXE is provided "as is",
+   without warranty of any kind, and no support or updates are promised. Do
+   not use it where a failure could cause death, injury or serious damage.
+
+8. Liability. To the extent the law allows, the licensor is not liable for
+   any damage arising from the use of DAWXE. This does not limit liability for
+   intent, gross negligence, death or personal injury, or any other liability
+   that the law does not allow to be limited. Consumers keep the rights their
+   law gives them.
+
+9. Ending. This licence ends automatically if you break it. You must then
+   stop using DAWXE and delete it.
+
+10. Law. Slovenian law applies. Consumers also keep the protection of the
+    mandatory law of the country where they live.
