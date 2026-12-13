@@ -1,7 +1,7 @@
 DAWXE END-USER LICENCE
 
 Copyright (c) 2026 Sašo Z., Kranj, Slovenia. All rights reserved.
-Contact: dawxe.si@gmail.com · Official download: https://github.com/JSstudent/DAWXE.Releases
+Contact: dawxe.si@gmail.com · Official download: https://github.com/SasoGH/DAWXE.Releases
 
 By installing or using DAWXE you accept this licence. If you do not accept it,
 do not install or use DAWXE.

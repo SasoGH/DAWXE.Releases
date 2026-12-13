@@ -1,87 +1,62 @@
 <h1 align="center">
-  <img src=".github/images/workspace.png" width="100%" alt="DAWXE illustrated workspace with Codex, a PowerShell test run and a photo open in File Explorer">
+  <img src=".github/images/banner.png" width="100%" alt="DAWXE">
 </h1>
 
 <p align="center">
-  <strong>Your terminals, AI agents and Git, side by side.</strong><br>
-  DAWXE brings local and SSH sessions into one Windows workspace.<br>
-  Let agents hand off tasks between panes. Save the layout for tomorrow.
+  <strong>Terminals, AI agents and Git in one Windows workspace.</strong><br>
+  Split your screen, hand off tasks between agents and reopen the whole layout tomorrow.
 </p>
 
 <p align="center">
-  <a href="https://github.com/JSstudent/DAWXE.Releases/releases/latest"><img src=".github/images/download.png" width="266" alt="Download DAWXE for Windows"></a><br>
+  <a href="https://github.com/SasoGH/DAWXE.Releases/releases/latest"><img src=".github/images/download.png" width="266" alt="Download DAWXE for Windows"></a><br>
   Windows 10 &amp; 11 · x64 · <a href="LICENSE.txt">Free for personal, non-commercial use only</a>
 </p>
 
-<p align="center">
-  <a href="#agent-crews">Agent crews</a> ·
-  <a href="#save-and-restore">Save and restore</a> ·
-  <a href="#pane-modes">Pane modes</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#privacy-and-licence">Privacy and licence</a>
-</p>
+[![DAWXE showing a trail guide in Explorer’s HTML preview, with the file tree, Git changes and two agent panes](.github/images/workspace.png)](.github/images/workspace.png)
 
-## Agent crews
+## Why DAWXE
 
-> Add arrow keys to my photo gallery. Ask Claude Code to review the change, then fix any issues it finds.
+- **Build your own grid.** Launch 1–8 panes, then split them to fit up to 16 per tab. Mix PowerShell, Command Prompt and WSL. Zoom one pane or broadcast input to several.
+- **Run an agent crew.** Enable **D-MCP** to let supported agents launch workers, hand off tasks and collect results. Press <kbd>Alt+A</kbd> to follow the crew across workspaces.
+- **Switch between shell and Explorer.** Edit files, preview HTML and Markdown, compare Git changes and open a shell in the folder you’re browsing.
+- **Keep remote jobs running.** Connect over SSH, transfer files with SFTP and reattach to remote tmux sessions after a disconnect.
+- **[Reopen your workspace](.github/images/restore.png).** Restore tabs, pane sizes, folders, modes and focus. Save a single tab as a reusable session. Ordinary shells start fresh.
+- **Dictate locally.** Use Whisper to speak into a terminal or editor.
 
-Enable **D-MCP** when launching Codex. It can open a pane for Claude Code, send it the review task and collect the findings. Ask for another pass in the same conversation without copying messages between terminals.
+## Screenshots
 
-![Codex asks Claude Code to review gallery.js. Claude Code flags an edge case involving empty albums.](.github/images/handoff.png)
+Captured in DAWXE with the Trailbook sample project and demo agent clients. Select a screenshot to enlarge it.
 
-DAWXE gives supported agents **27 Model Context Protocol tools** on Windows, WSL and SSH. They can split panes, launch other agents, exchange tasks and save layouts. You choose which launches get D-MCP.
+| Launcher | Agent dashboard |
+| :---: | :---: |
+| [![Setting up Explorer, Claude Code and Codex in three panes](.github/images/launcher.png)](.github/images/launcher.png) | [![A D-MCP crew with two reports in and one task still running](.github/images/handoff.png)](.github/images/handoff.png) |
+| **8 terminals** | **16 terminals** |
+| [![Eight terminal panes plotting trail elevations in two rows](.github/images/eight.png)](.github/images/eight.png) | [![Sixteen independent terminals in a four-by-four grid](.github/images/sixteen.png)](.github/images/sixteen.png) |
 
-Open the **Agent dashboard** with <kbd>Alt+A</kbd>. See who’s working across all workspaces, follow task assignments in the crew tree and jump to any agent’s pane. Dock it to keep an eye on progress.
+## Get started
 
-**D-MCP supports** Claude Code, OpenAI Codex CLI, GitHub Copilot CLI, OpenCode CLI and Antigravity CLI. DAWXE also launches Grok Build, Hermes Agent, Kilo CLI and Kimi Code CLI.
+1. Download `DAWXE_<version>_x64-setup.exe` from the [latest release](https://github.com/SasoGH/DAWXE.Releases/releases/latest) and run it for your Windows account.
+2. Choose a local folder or SSH host, pick a layout and set each pane’s startup mode.
+3. For D-MCP, install Claude Code, OpenAI Codex CLI, GitHub Copilot CLI, OpenCode CLI or Antigravity CLI separately. Subscriptions aren’t included. Agents can change files, so keep backups.
 
-Install your own CLIs and sign in with your accounts. Subscriptions aren’t included. Agents can change or delete files, so keep backups.
+<details>
+<summary>Windows SmartScreen, updates and uninstall</summary>
 
-## Save and restore
+The installer has no publisher certificate yet. If SmartScreen shows *Windows protected your PC*, compare the file’s SHA-256 with the release page before choosing **More info → Run anyway**.
 
-Keep the gallery, code review and home server in separate tabs. Choose **Save and Close**. When you reopen the workspace, DAWXE restores the tab order, pane sizes, folders, modes, focus and zoom. Autosave tracks layout changes between saves.
+Updates install only when you choose. Uninstall through **Windows Settings → Apps**. Your workspaces and settings remain in `%APPDATA%\DAWXE` until you delete that folder.
 
-![The Afterglow workspace has three saved tabs. Gallery pairs Codex and PowerShell with Explorer, Review pairs Claude Code with Git, and Home server pairs SSH and tmux with remote files.](.github/images/restore.png)
-
-- **Reuse one tab** by saving it as a named session. Open it in another workspace for a fresh start with the same layout.
-- **Keep remote jobs running** in tmux over SSH. DAWXE can reattach when you return. Ordinary shells start fresh, and terminal scrollback isn’t saved.
-- **Resume a conversation** with Claude Code, Codex or Antigravity CLI when DAWXE can identify it. Enable the experimental **Settings → Agents → Resume agent conversations on restore** option.
-
-## Pane modes
-
-Launch **1–8 panes** in a grid, columns or rows. Drag dividers, swap panes or duplicate a setup. Grow a tab to **16 panes** or spread projects across up to **eight workspace windows**.
-
-| Mode | What you can do |
-| --- | --- |
-| **Terminal** | Pick PowerShell, Command Prompt or WSL. Start a shell, run a command or launch an agent in each pane. |
-| **SSH** | Open several terminals over one connection. Browse and transfer remote files with SFTP. |
-| **Explorer** | Switch a terminal to its folder view. Edit files, preview Markdown, HTML and images, then start a new shell in the current folder. |
-| **Git** | Compare changes side by side, browse history and create branches in Explorer, locally or over SSH. |
-
-Zoom a pane with <kbd>Ctrl+Shift+Enter</kbd> and press again to return to the grid. Search output with <kbd>Ctrl+Shift+F</kbd>. To type in several terminals at once, use **Broadcast**. <kbd>Ctrl+Shift+B</kbd> selects all eligible terminals in the tab.
-
-To dictate, turn on **Settings → Voice** and download a Whisper model. Dictation runs on your PC and works in terminals and the file editor.
-
-## Installation
-
-1. Download `DAWXE_<version>_x64-setup.exe` from the [latest release](https://github.com/JSstudent/DAWXE.Releases/releases/latest).
-2. Run setup for your Windows account. The installer has no publisher certificate yet. If SmartScreen shows *Windows protected your PC*, compare the file’s SHA-256 with the release page before choosing **More info → Run anyway**.
-3. Launch DAWXE, choose a local folder or SSH host and pick a layout. A shell and File Explorer make a good first pair.
-
-**Updates** install only when you choose. To uninstall, use **Windows Settings → Apps**. Your settings and workspaces stay in `%APPDATA%\DAWXE` until you delete that folder.
+</details>
 
 ## Privacy and licence
 
-**No DAWXE account, analytics or telemetry.** DAWXE sends nothing to its author. The startup update check is its only automatic connection. GitHub sees your IP address and DAWXE version. You can turn off **Check for updates at startup** in Settings. You initiate SSH connections, agent sessions and voice model downloads. Agent providers have their own privacy policies.
+**No DAWXE account, analytics or telemetry.** DAWXE sends nothing to its author. Its only automatic connection is the startup update check. GitHub sees your IP address and DAWXE version. You can turn off **Check for updates at startup** in Settings. Agent providers have their own privacy policies.
 
-DAWXE is [free for personal, non-commercial use only](LICENSE.txt) on computers you own. The licence excludes workplace use, paid work and use by or for any business or organization. You may link here or publish a winget or Scoop entry that downloads the original installer from here. Please don’t rehost DAWXE, sell it or distribute modified builds.
+[Personal, non-commercial use only](LICENSE.txt) on computers you own. No workplace, paid or organizational use. Linking here and winget or Scoop entries that download from here are welcome. Please don’t rehost DAWXE, sell it or distribute modified builds.
 
-## Bugs and security
+## Support
 
-- [Report a bug](https://github.com/JSstudent/DAWXE.Releases/issues/new?template=bug.yml). Issues are public. Leave out logs, paths, host names, user names and tokens.
-- **Report security problems privately** through **Security → Report a vulnerability** or email [dawxe.si@gmail.com](mailto:dawxe.si@gmail.com). Never post them in an issue.
-
-DAWXE is made by one person. Help is best effort.
+[Report a bug](https://github.com/SasoGH/DAWXE.Releases/issues/new?template=bug.yml) without logs, paths, host names, user names or tokens. **Report security issues privately** through **Security → Report a vulnerability** or [dawxe.si@gmail.com](mailto:dawxe.si@gmail.com).
 
 ---
 
