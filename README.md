@@ -51,7 +51,7 @@ Launch Claude Code with **Agent options → D-MCP** to connect DAWXE’s Model C
 
 > Open a Codex pane to check how `trails.mjs` calculates elevation gain. If it counts downhill sections, fix the bug and ask Codex to review the fix.
 
-Claude can send the follow-up to the same Codex conversation. The 31 tools in DAWXE 1.3.2 also let agents split panes, save layouts and show Git diffs in Explorer.
+Claude can send the follow-up to the same Codex conversation. The 31 tools in DAWXE 1.4.0 also let agents split panes, save layouts and show Git diffs in Explorer.
 
 Press <kbd>Alt+A</kbd> to open the **Agent dashboard**. Track assignments across workspaces, jump to an agent’s pane or dock the dashboard to watch reports come in.
 
