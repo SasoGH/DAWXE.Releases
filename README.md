@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/SasoGH/DAWXE.Releases/releases/latest"><img src=".github/images/download.png" width="266" alt="Download DAWXE for Windows"></a><br>
   Windows 10 &amp; 11 · x64 · <a href="LICENSE.txt">Free for personal, non-commercial use only</a><br>
-  Or <a href="https://get.dawxe.workers.dev/">try the demos in your browser</a> on the DAWXE website.
+  Or <a href="https://dawxe.si/">try the demos in your browser</a> on the DAWXE website.
 </p>
 
 [![DAWXE showing a trail guide in Explorer’s HTML preview, with the file tree, Git changes and two agent panes](.github/images/workspace.png)](.github/images/workspace.png)
